@@ -14,7 +14,11 @@
 
 **OUTPUT SCREENSHOTS:**
 
+This is the homepage where user can enter the food item name of his wish and can know the nutrition details.
+
 ![](https://github.com/BinduMadamanchi/ICP3/blob/master/bou1.PNG?raw=true)
+
+Here the details will be displayed, once user clicks 'Get Nutrition Details'.
 
 ![](https://github.com/BinduMadamanchi/ICP3/blob/master/bou2.PNG?raw=true)
 
